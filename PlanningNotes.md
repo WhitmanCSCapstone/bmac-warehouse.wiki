@@ -11,4 +11,4 @@ I look forward to meeting with your team. Please think about how I can best advi
 
 _Janet_
 
-P.S. You are welcome to delete this message and use this space for your own planning.
+P.S. You are welcome to delete this message and use this space for your own planning, though you may want to keep the links handy somewhere.
