@@ -65,13 +65,13 @@ Capture your understandings here:
 
 Discuss your collective learning goals for the capstone project. What do you want to gain from the experience? What would make you proud of your work as a team?
 
-_Write 2-3 sentences here that capture your shared agreement._
+Learning about the local institution would prove rewarding for our team. We would be very proud if our new software actually proves to be useful to BMAC. We would like to gain practical experience cooperating with our teammates and meeting project deadlines.
 
 ## Team Coordination
 
 Discuss any preferences for when you like to work, the technologies you might use to coordinate between meetings, your expectations for responsiveness, and any constraints that might limit when you are available. Consider potential roles you might need to coordinate your work during meetings or between meetings (scribe, contrarian, discussion facilitator, project coordinator, client contact, version control expert, etc.) 
 
-_Capture your thoughts here._
+We should have established  times when we can meet. We should use GroupMe as a groupchat in order to keep a consistent chat available.
 
 ## Idiosyncracies
 Have each team member finish the following prompts:
