@@ -36,8 +36,8 @@ Capture your understandings here:
 * Jules Choquart
    Team Management
    User Experience
-   FrontEnd Web Development
-   React / JS / Python
+   FrontEnd Web Dev
+   ReactJS / Python
 
 * Pablo Fernandez
     Team Management
