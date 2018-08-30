@@ -5,8 +5,7 @@ Collaborative planning is a framework designed to initiate a conversation that h
 _Note this repository is public. If there is information you prefer not to write here, you can record your discussion on Slack instead. In particular, don't put phone numbers in this document!_
 
 ## Team Name
-
-_Choose a name for your team and write it here._
+Rainbow Dolphin Gumdrop Boys
 
 ## Collaborative Climate
 
