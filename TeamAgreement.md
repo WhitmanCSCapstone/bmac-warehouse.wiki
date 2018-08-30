@@ -19,11 +19,27 @@ _Write a paragraph here that captures your collective understanding of how you w
 
 Discuss your prior experiences as relevant to the CS capstone in general and your project in particular.
 Capture your understandings here:
-* _Team Member 1: ..._
-* _Team Member 2: ..._
-* _Team Member 3: ..._
-* _Team Member 4: ..._
-* _Team Member 5: ..._
+* Rajesh Narayan
+   Good Listener
+   Java / Javascript 
+
+* Paul Milloy
+   Communication 
+   Team Management
+   Documentation
+   Java / Python / JS / CSS
+   
+* Ben Limpich
+   Time Management
+   JS / Python / DJango / Web Dev / NodeJS
+
+* Jules Choquart
+   User Experience
+   React / JS / Python
+
+* Pablo Fernandez
+    Team Management
+    Python / Java / C++ / SQL / MySQL / PHP / CSS / JS
 
 ## Individual goals
 
