@@ -59,7 +59,7 @@ Capture your understandings here:
       Working on backend stuff so that I can be more versatile. Gain more practical experience. Having something to put in a portfolio after the project is completed. Having the project have real world use. 
 
 * Pablo Fernandez
-
+       To be able to make a difference with the food bank and help them more effectively manage their inventory system, and not have to worry about legacy code or code flaws. The thing that would make me feel most accomplished would be the system being well received by BMAC. 
 
 ## Team Goals
 
