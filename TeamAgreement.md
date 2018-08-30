@@ -34,7 +34,7 @@ Capture your understandings here:
    JS / Python / DJango / Web Dev / NodeJS
 
 * Jules Choquart
-   Team Management
+   Leadership Experience
    User Experience
    FrontEnd Web Dev
    ReactJS / Python
