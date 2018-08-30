@@ -47,11 +47,19 @@ Capture your understandings here:
 
 What do you each hope to learn or gain from the CS capstone? What would make you proud of your individual contributions?
 Capture your understandings here:
-* _Team Member 1: ..._
-* _Team Member 2: ..._
-* _Team Member 3: ..._
-* _Team Member 4: ..._
-* _Team Member 5: ..._
+* Rajesh Narayan
+     More practical experience and being able to satisfy client needs. Not being the weakest part of the chain and working as a team. 
+* Paul Milloy
+     I hope to gain an in-depth understanding of database building and management as well as teamwork and conflict resolution skills in a CS work environment. I would be most proud if my individual contributions solved difficult problems we faced when working on this project.
+
+* Ben Limpich
+     Learn more about working in a group on a long term computer science project. I would also hope to learn some new technologies. Would like to make something useful for society. 
+
+* Jules Choquart
+      Working on backend stuff so that I can be more versatile. Gain more practical experience. Having something to put in a portfolio after the project is completed. Having the project have real world use. 
+
+* Pablo Fernandez
+
 
 ## Team Goals
 
