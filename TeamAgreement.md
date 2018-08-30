@@ -34,7 +34,9 @@ Capture your understandings here:
    JS / Python / DJango / Web Dev / NodeJS
 
 * Jules Choquart
+   Team Management
    User Experience
+   FrontEnd Web Development
    React / JS / Python
 
 * Pablo Fernandez
