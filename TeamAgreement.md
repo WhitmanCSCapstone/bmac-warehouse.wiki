@@ -82,6 +82,9 @@ I know something about me that can annoy others is me telling you what to do, bu
 * Ben:
 My style of communication is very direct, so I appreciate people being straight with me. Also a personal pet peeve of mine is interruptions. I don't like when people talk over each other.
 
-* Rajesh
+* Rajesh:
 I like direct communication, and prefer being told when I am not doing something right. I tend to work in spurts, and I like having a direction towards which I'm working. I don't like people making personal attacks towards each other - we are on a team, and I would like a certain level of professionalism.
-_Capture your thoughts here._
+
+* Pablo: 
+I like having everyone be on the same page and helping people who don't understand certain things so that we
+can all cooperate together. I think that finding everyones best skills can help the team work together better. 
