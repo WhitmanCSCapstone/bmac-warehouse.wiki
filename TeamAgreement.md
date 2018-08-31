@@ -79,4 +79,7 @@ Have each team member finish the following prompts:
  I find it annoying when other people don't put it as much work as I am putting in, don't communicate what they are doing, and don't tell me when I am doing something wrong or not doing enough as per their standards.
 I know something about me that can annoy others is me telling you what to do, but am not aware of too many other things let me know if I am being annoying.
 
+* Ben:
+My style of communication is very direct, so I appreciate people being straight with me. Also a personal pet peeve of mine is interruptions. I don't like when people talk over each other.
+
 _Capture your thoughts here._
