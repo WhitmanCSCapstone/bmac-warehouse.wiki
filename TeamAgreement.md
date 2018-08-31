@@ -71,7 +71,7 @@ Learning about the local institution would prove rewarding for our team. We woul
 
 Discuss any preferences for when you like to work, the technologies you might use to coordinate between meetings, your expectations for responsiveness, and any constraints that might limit when you are available. Consider potential roles you might need to coordinate your work during meetings or between meetings (scribe, contrarian, discussion facilitator, project coordinator, client contact, version control expert, etc.) 
 
-We should have established  times when we can meet. We should use GroupMe as a groupchat in order to keep a consistent chat available.
+We should have established times when we can meet. We should use GroupMe as a groupchat in order to keep a consistent chat available.
 
 ## Idiosyncracies
 Have each team member finish the following prompts:
@@ -82,4 +82,6 @@ I know something about me that can annoy others is me telling you what to do, bu
 * Ben:
 My style of communication is very direct, so I appreciate people being straight with me. Also a personal pet peeve of mine is interruptions. I don't like when people talk over each other.
 
+* Rajesh
+I like direct communication, and prefer being told when I am not doing something right. I tend to work in spurts, and I like having a direction towards which I'm working. I don't like people making personal attacks towards each other - we are on a team, and I would like a certain level of professionalism.
 _Capture your thoughts here._
