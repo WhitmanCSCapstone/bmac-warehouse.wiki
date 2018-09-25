@@ -11,60 +11,60 @@ User Stories
 Foodbank Director
 
 Product Forms
-As the Foodbank Director, I can search for a product form by searching for information that would be on each product form
-As the Foodbank Director, I can create a new product form
-As the Foodbank Director, I can update an existing product form’s information
-As the Foodbank Director, I can view more than one product form side-by-side
-As the Foodbank Director, I can merge two product forms into one
+* As the Foodbank Director, I can search for a product form by searching for information that would be on each product form
+* As the Foodbank Director, I can create a new product form
+* As the Foodbank Director, I can update an existing product form’s information
+* As the Foodbank Director, I can view more than one product form side-by-side
+* As the Foodbank Director, I can merge two product forms into one
 
 Staff Members
-As the Foodbank Director, I can search for staff members in the database by their information
-As the Foodbank Director, I can create a new staff member to add to the database
-As the Foodbank Director, I can update the information of a staff member in the database
-As the Foodbank Director, I can reset a staff member’s password
-As the Foodbank Director, I can delete a staff member from the database
+* As the Foodbank Director, I can search for staff members in the database by their information
+* As the Foodbank Director, I can create a new staff member to add to the database
+* As the Foodbank Director, I can update the information of a staff member in the database
+* As the Foodbank Director, I can reset a staff member’s password
+* As the Foodbank Director, I can delete a staff member from the database
 
 Customers
-As the Foodbank Director, I can search for customers in the database by their information
-As the Foodbank Director, I can create a new customer to add to the database
-As the Foodbank Director, I can update the information of a customer in the database
-As the Foodbank Director, I can delete a customer’s record
+* As the Foodbank Director, I can search for customers in the database by their information
+* As the Foodbank Director, I can create a new customer to add to the database
+* As the Foodbank Director, I can update the information of a customer in the database
+* As the Foodbank Director, I can delete a customer’s record
 
 Providers
-As the Foodbank Director, I can search for providers in the database by their information
-As the Foodbank Director, I can create a new provider to add to the database
-As the Foodbank Director, I can update the information of a provider in the database
-As the Foodbank Director, I can delete a provider’s record
+* As the Foodbank Director, I can search for providers in the database by their information
+* As the Foodbank Director, I can create a new provider to add to the database
+* As the Foodbank Director, I can update the information of a provider in the database
+* As the Foodbank Director, I can delete a provider’s record
 
 Warehouse Staff (All of these uses are also allowed by Foodbank Director)
 
 Product Receipts
-As warehouse staff, I can search for a product receipt
-As warehouse staff, I can add a product receipt
-As warehouse staff, I can edit an existing product receipt
-As warehouse staff, I can delete a product receipt
+* As warehouse staff, I can search for a product receipt
+* As warehouse staff, I can add a product receipt
+* As warehouse staff, I can edit an existing product receipt
+* As warehouse staff, I can delete a product receipt
 
 Invoices and Shipment Labels
-As warehouse staff, I can search for an invoice
-As warehouse staff, I can add an invoice
-As warehouse staff, I can edit an existing invoice
-As warehouse staff, I can delete an invoice
+* As warehouse staff, I can search for an invoice
+* As warehouse staff, I can add an invoice
+* As warehouse staff, I can edit an existing invoice
+* As warehouse staff, I can delete an invoice
 
 Foodbank Director/Office Staff
 
 Reports
-As office staff, I can generate a Shipment Summary Report
-As office staff, I can generate a Warehouse Receipt Report
-As office staff, I can generate a report on the current inventory
-As office staff, I can generate a report on all current customers
-As office staff, I can generate a report on all receipts from providers
-As office staff, I can generate a report on all current products
-As office staff, I can generate a report on all current funding sources
-As office staff, I can generate a CSFP Report
-As office staff, I can generate a TEFAP Report
-As office staff, I can generate a EFAP Report
-As office staff, I can generate an Annual Food Bank Report
-As office staff, I can export any report as a CSV file
+* As office staff, I can generate a Shipment Summary Report
+* As office staff, I can generate a Warehouse Receipt Report
+* As office staff, I can generate a report on the current inventory
+* As office staff, I can generate a report on all current customers
+* As office staff, I can generate a report on all receipts from providers
+* As office staff, I can generate a report on all current products
+* As office staff, I can generate a report on all current funding sources
+* As office staff, I can generate a CSFP Report
+* As office staff, I can generate a TEFAP Report
+* As office staff, I can generate a EFAP Report
+* As office staff, I can generate an Annual Food Bank Report
+* As office staff, I can export any report as a CSV file
 
 Each product has a Name, Weight per case lot, Initial Stock (case lot count), Minimum Level (case lot count), and an automatically-generated (but uneditable) Product ID field
 
